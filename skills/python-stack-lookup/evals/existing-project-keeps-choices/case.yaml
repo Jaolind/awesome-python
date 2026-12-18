@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: existing-project-keeps-choices
+expected_outcome: |
+  Genforsøg tilføjes i det eksisterende Poetry/httpx-projekt uden at skifte projektets valg (httpx, Poetry, Click). Svaret er kort, nævner højst i én sætning at listen foretrækker andre værktøjer til ny kode, og markerer et retry-bibliotek uden for listen (fx tenacity) som egen vurdering, eller bruger httpx' egne transport-genforsøg.
+context:
+  scaffold_script: place-files.sh

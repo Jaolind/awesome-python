@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "ghtool"
+version = "0.3.1"
+description = "Små kommandoer til mine GitHub-repos"
+authors = ["Ejeren <ejer@example.com>"]
+packages = [{ include = "ghtool", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+httpx = "^0.28"
+click = "^8.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3"
+
+[tool.poetry.scripts]
+ghtool = "ghtool:cli"
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"

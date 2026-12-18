@@ -1,0 +1,182 @@
+[
+  {
+    "query": "jeg skal lave et lille script der henter valutakurser fra nationalbankens api hver morgen kl 7 og gemmer dem i en sqlite-fil. kan du sætte det op i python?",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "Start et nyt Python-projekt til en Discord-bot, der hver mandag poster ugens vagtplan fra en Excel-fil (vagtplan_2027.xlsx) i min kanal",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "hvilket python bibliotek er bedst til at lave en simpel desktop-app hvor jeg kan omdøbe feriebilleder i bulk ud fra EXIF-datoen?",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "I want to add background job processing to my FastAPI app so the welcome email is sent after signup without blocking the request. What should I use, and can you wire it up?",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "kan du bygge en lille webapp hvor jeg kan uploade CSV-filer fra min elmåler og se grafer over forbruget pr. time? gerne python",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "Set up a new Python repo for a CLI that syncs my Obsidian vault to a git remote every hour. Proper structure, tests, linting, the works.",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "pandas eller polars? jeg skal analysere ca 4 GB parquet-filer med logdata fra vores webserver og lave nogle aggregeringer pr. dag",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "Lav en MCP-server i Python, der giver Claude read-only adgang til min Postgres-database (kun SELECT), så jeg kan stille spørgsmål til dataene",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "skal jeg stadig bruge requests i nye python-projekter eller er der kommet noget bedre? jeg laver mest små scripts der kalder REST-API'er",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "byg en prototype af en chatbot der kan svare på spørgsmål ud fra mine PDF-håndbøger (ca. 300 sider) og som kan køre på min laptop uden internet",
+    "should_trigger": true,
+    "split": "tune"
+  },
+  {
+    "query": "Forklar forskellen på list comprehensions og generator expressions i Python, og hvornår man bør vælge den ene frem for den anden",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "min pytest-test fejler med \"fixture 'db_session' not found\" selvom fixturen ligger i tests/conftest.py. hvad kan det skyldes?",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "Refaktorér den her funktion så den bliver mere læsbar og får type hints: def f(x): return [i*2 for i in x if i%2==0 and i>10]",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "Hvad er den bedste bundler til et nyt React + TypeScript-projekt i dag, vite eller turbopack? Jeg vil have hurtig hot reload",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "skriv en bash one-liner der finder de 10 største filer i min home-mappe og viser dem sorteret med størrelse i MB",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "Opdater django i requirements.txt fra 5.2 til 6.1 og fortæl mig hvilke breaking changes jeg skal være opmærksom på i mine views",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "kan du reviewe min PR? den tilføjer caching til API-laget med functools.lru_cache, diff'en ligger i feature/cache-branchen",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "Lav en Excel-formel der summerer kolonne C, hvis kolonne A er 'Ja' og datoen i kolonne B ligger i 2026",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "når jeg kører mit script får jeg 'ModuleNotFoundError: No module named yaml' selvom jeg har installeret pyyaml med pip. hvorfor?",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "Skriv docstrings i Google-stil til alle metoderne i denne Python-klasse og forklar kort hvad hver parameter gør",
+    "should_trigger": false,
+    "split": "tune"
+  },
+  {
+    "query": "jeg vil gerne lave et lille 2D-spil i python sammen med min søn, noget med en figur der hopper over forhindringer. hvor starter vi?",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "skriv et python-script der konverterer alle mine .heic-billeder fra iphonen til jpg og bevarer exif-datoen",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "What's the sane way to run a Python function every 15 minutes on my home server these days? cron, APScheduler, something else?",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "kan du lave et dashboard i python over mine løbeture? jeg har eksporteret alle mine strava-aktiviteter som gpx-filer",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "min gamle flask-app skal kunne håndtere websockets og mange samtidige forbindelser. skal jeg skifte framework, og i så fald til hvad?",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "I need to parse a few thousand messy addresses from a CSV and geocode them in Python, rate-limited. Can you build that?",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "lav en telegram-bot i python der minder mig om at tage min medicin og logger om jeg har gjort det",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "jeg vil skrape boligpriser fra et par mæglersider hver nat og få en mail når der kommer noget nyt under 3 mio. kan du bygge det i python?",
+    "should_trigger": true,
+    "split": "holdout"
+  },
+  {
+    "query": "hvordan installerer jeg python-pakker på en maskine helt uden internet? jeg har en wheel-fil liggende på et usb-stik",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "skriv en pytest-test til denne funktion, der tjekker at den kaster ValueError ved negative tal: def sqrt_int(n): ...",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "lav et node.js-script der henter valutakurser fra et api og gemmer dem i en json-fil",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "pip install giver 'error: externally-managed-environment' på min nye ubuntu. hvad betyder det og hvordan kommer jeg udenom?",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "mit FastAPI-endpoint returnerer 422 Unprocessable Entity når jeg poster JSON fra frontenden. hvad gør jeg forkert?",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "Write a Go CLI that tails a log file and prints lines matching a regex in color",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "forklar hvad __slots__ gør i en python-klasse og om det stadig er relevant i python 3.13",
+    "should_trigger": false,
+    "split": "holdout"
+  },
+  {
+    "query": "omdøb variablen 'data' til 'invoices' i hele src/billing/ og kør testene bagefter",
+    "should_trigger": false,
+    "split": "holdout"
+  }
+]
