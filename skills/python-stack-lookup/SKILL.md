@@ -16,6 +16,7 @@ Tilpas indsatsen til opgaven, så opslaget hjælper i stedet for at forsinke:
 | Situation | Gør dette |
 |---|---|
 | Nyt projekt, ny app eller service, større feature | Fuld stak-brief (format nedenfor), før den første kodelinje |
+| Lille script i én fil | Kort opslag og en kort brief med kun scriptets egne biblioteker. Skriv ét script med afhængighederne øverst (inline-metadata efter PEP 723), så det kører med `uv run script.py`. Fundamentet fra standardstakken (pyproject, test, lint, pre-commit) hører til projekter, ikke til enkelte scripts |
 | Én ny afhængighed i et eksisterende projekt | Kort opslag (`where`/`search`) og én linje i svaret om valget og hvorfor |
 | Eksisterende projekt med etablerede valg | Behold projektets valg, og slå kun op for nye behov. Er et eksisterende valg afløst eller frarådet på listen, så nævn det i én linje, men skift ikke uopfordret |
 | Brugeren har selv valgt et bibliotek | Brug det. Tjek med `where`, og sig kun noget, hvis listen fraråder det eller har en klar afløser |

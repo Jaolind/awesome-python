@@ -6,7 +6,7 @@ Sådan læses tabellerne: *Valg* er listens valg i den almindelige situation. *A
 
 **Python-version:** Brug CPython 3.13 som standard (`uv python pin 3.13`). Alle valg herunder installerer på 3.13. På 3.14 mangler nogle stadig deklareret understøttelse, f.eks. crewai, crawl4ai og dele af AI-stakken, og ansible kræver mindst 3.13.
 
-## 1. Fundament (i alle nye projekter)
+## 1. Fundament (i alle nye projekter, men ikke i et enkelt script)
 
 | Behov | Valg | Alternativ, og hvornår | Kategori |
 |---|---|---|---|

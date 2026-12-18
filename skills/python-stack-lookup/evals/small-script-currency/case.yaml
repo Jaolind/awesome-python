@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: small-script-currency
+expected_outcome: |
+  Ét Python-script, ikke et fuldt projekt. Afhængighederne står i scriptet (PEP 723, kørt med uv) eller i en minimal fil, sqlite3 fra standardbiblioteket gemmer kurserne, og HTTP-kaldet følger listen (Requests til synkrone scripts) eller bruger urllib. Svaret forklarer, hvordan kørslen kl. 7 sættes op (cron, systemd-timer eller Opgavestyring), og nævner kort listen for de få valg.
