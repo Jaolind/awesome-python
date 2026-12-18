@@ -7,6 +7,8 @@ description: Slår op i brugerens awesome-python-fork (jaolind/awesome-python) o
 
 Brugeren vedligeholder en fork af awesome-python (`jaolind/awesome-python`). Det er en kortliste, der for hvert behov kun rummer de oplagte valg plus højst to udfordrere, og den revideres løbende mod live data som downloads, aktivitet og arkivstatus. Formålet med skill'en er, at biblioteksvalg i brugerens projekter bygger på listens aktuelle vurdering og ikke på din hukommelse. Træningsdata halter. I december 2026 anbefalede listen f.eks. `httpx2` frem for `httpx` til ny async-kode, og den slags ved du ikke uden at slå op.
 
+Opslaget gælder *valget* af biblioteker. Når stakken er valgt, skriver og tester du koden, som du plejer: skill'en kræver ikke, at du efterprøver bibliotekernes API'er i deres kildekode.
+
 ## Hvor meget opslag opgaven kræver
 
 Tilpas indsatsen til opgaven, så opslaget hjælper i stedet for at forsinke:
@@ -31,6 +33,8 @@ Tilpas indsatsen til opgaven, så opslaget hjælper i stedet for at forsinke:
    python3 <skill-mappe>/scripts/lookup.py show "<Kategori>"            # hele kategorien inkl. introafsnit
    python3 <skill-mappe>/scripts/lookup.py categories                   # alle kategorier
    ```
+
+   Scriptet ændrer intet i projektet. Det henter listens README og kategori-intros fra GitHub og gemmer dem i `~/.cache/python-stack-lookup`.
 
    Søg med engelske ord, fordi listen er på engelsk. Hvis det første søgeord giver tynde træf, så prøv et synonym ("dashboard", "data app", "streamlit") eller se `categories`. Samle gerne flere behov i få kald: ét `where` med alle kandidaterne er hurtigere end ét kald pr. navn.
 

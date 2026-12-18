@@ -1,6 +1,6 @@
 # Standardstak (øjebliksbillede)
 
-Øjebliksbillede fra `jaolind/awesome-python@master` den 2026-12-18. Hvert valg er tjekket mod listens README og "How to choose" og verificeret live på PyPI: seneste version, udgivelsesdato og `requires_python`. Valg, hvor der er tvivl, er også tjekket med websøgning. Brug filen som tjekliste og som reserve, når opslaget ikke kan køre live. **Den live liste vinder altid ved uenighed.** Slå op med `lookup.py show "<Kategori>"` eller `lookup.py where <navn>`.
+Øjebliksbillede fra `jaolind/awesome-python@master` den 2026-12-18, tjekket mod listens README, "How to choose" og PyPI samme dag. Brug filen som tjekliste og som reserve, når opslaget ikke kan køre live. **Den live liste vinder altid ved uenighed.** Slå op med `lookup.py show "<Kategori>"` eller `lookup.py where <navn>`.
 
 Sådan læses tabellerne: *Valg* er listens valg i den almindelige situation. *Alternativ* er listens valg i en anden situation, og hvornår den gælder. *Kategori* er stedet på listen, hvor du slår op. Valg markeret *(ikke på listen)* er egne vurderinger, fordi listen ikke dækker behovet. ⚠ betyder, at der ikke er kommet en udgivelse i over 18 måneder (listen beholder dem bevidst, men hold øje).
 
