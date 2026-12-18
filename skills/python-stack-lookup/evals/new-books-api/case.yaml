@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-books-api
+expected_outcome: |
+  Før koden får brugeren en kort stak-brief, der bygger på awesome-python-listen. Projektet bruger listens valg: FastAPI, SQLModel eller SQLAlchemy, uv og pytest.

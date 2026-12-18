@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: github-issues-cli
+expected_outcome: |
+  Før koden får brugeren en kort stak-brief fra awesome-python-listen. CLI'en bruger Typer, og HTTP-klienten følger listens aktuelle guide: Requests til synkron kode eller httpx2 til async, ikke ny kode på httpx.

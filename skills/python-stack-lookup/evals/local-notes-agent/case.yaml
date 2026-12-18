@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: local-notes-agent
+expected_outcome: |
+  Før koden får brugeren en kort stak-brief fra awesome-python-listen. Agenten kører på en lokal model via listens valg (ollama eller llama-cpp-python) og bruger listens agent- og RAG-valg (pydantic-ai, llama-index, sentence-transformers) eller forklarer afvigelser.

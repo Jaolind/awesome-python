@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: pdf-invoice-dependency
+expected_outcome: |
+  Et kort, proportionalt svar: et bibliotek som listen nævner til PDF-tekst og -tabeller (pypdf til tekst, PyMuPDF eller Docling til tabeller), tilføjet til det eksisterende uv-projekt, med et kort kodeeksempel.
+context:
+  scaffold_script: place-files.sh
